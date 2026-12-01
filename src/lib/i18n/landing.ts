@@ -3,6 +3,7 @@ export type LandingLang = 'EN' | 'DE';
 export const LANDING = {
 	EN: {
 		navHow: 'How it works',
+		navHowShort: 'How',
 		navClinics: 'Demo',
 		navAbout: 'About',
 		navContact: 'Contact',
@@ -255,6 +256,7 @@ export const LANDING = {
 	},
 	DE: {
 		navHow: 'So funktioniert es',
+		navHowShort: 'So',
 		navClinics: 'Demo',
 		navAbout: 'Über uns',
 		navContact: 'Kontakt',
